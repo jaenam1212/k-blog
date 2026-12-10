@@ -1,11 +1,17 @@
 import { notFound } from 'next/navigation';
 import Link from 'next/link';
-import { getProductBySlugAsync, fetchProductsFromDb } from '@/lib/products';
+import {
+  getProductBySlugAsync,
+  fetchProductsFromDb,
+  pickRelatedProducts,
+} from '@/lib/products';
+import { normalizeCategory } from '@/lib/categories';
 import { Locale, DICTIONARY, LOCALES } from '@/lib/i18n';
 import { siteUrl } from '@/lib/site';
 import { AdSenseSlot } from '@/components/AdSenseSlot';
 import { AffiliateButton } from '@/components/AffiliateButton';
 import { SignalCTA } from '@/components/SignalCTA';
+import { ProductCard } from '@/components/ProductCard';
 
 export const revalidate = 60;
 
@@ -76,12 +82,17 @@ export default async function ProductDetailPage({
   const dict = DICTIONARY[currentLang] || DICTIONARY.en;
   const content = product.i18n[currentLang] || product.i18n.en;
 
+  const section = normalizeCategory(product.category);
   const categoryLabels: Record<string, string> = {
     'convenience-food': dict.convenienceFood,
     'k-beauty': dict.kBeauty,
     'k-fashion': dict.kFashion,
     tech: dict.tech,
   };
+  const categoryLabel = section ? categoryLabels[section] || section : product.category;
+
+  const allProducts = await fetchProductsFromDb();
+  const related = pickRelatedProducts(allProducts, product, 3);
 
   const allImages = product.images && product.images.length > 0 ? product.images : [product.imageUrl];
 
@@ -138,23 +149,90 @@ export default async function ProductDetailPage({
     },
       };
 
+  const breadcrumbLd = {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      {
+        '@type': 'ListItem',
+        position: 1,
+        name: dict.siteName,
+        item: siteUrl(`/${currentLang}`),
+      },
+      ...(section
+        ? [
+            {
+              '@type': 'ListItem',
+              position: 2,
+              name: categoryLabel,
+              item: siteUrl(`/${currentLang}/${section}`),
+            },
+          ]
+        : []),
+      {
+        '@type': 'ListItem',
+        position: section ? 3 : 2,
+        name: content.title,
+        item: siteUrl(`/${currentLang}/post/${product.slug}`),
+      },
+    ],
+  };
+
+  const faqLd =
+    content.faq && content.faq.length > 0
+      ? {
+          '@context': 'https://schema.org',
+          '@type': 'FAQPage',
+          mainEntity: content.faq.map((entry) => ({
+            '@type': 'Question',
+            name: entry.q,
+            acceptedAnswer: { '@type': 'Answer', text: entry.a },
+          })),
+        }
+      : null;
+
   return (
     <article className="max-w-2xl mx-auto py-4">
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
       />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbLd) }}
+      />
+      {faqLd && (
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(faqLd) }}
+        />
+      )}
 
-      {/* Back Link */}
-      <div className="mb-6">
+      {/* Breadcrumb */}
+      <nav
+        aria-label="Breadcrumb"
+        className="mb-6 flex flex-wrap items-center gap-1.5 text-xs text-zinc-400 dark:text-zinc-500"
+      >
         <Link
-          href={`/${currentLang}/${product.category}`}
-          className="text-xs text-zinc-400 hover:text-zinc-700 dark:hover:text-zinc-300 transition-colors inline-flex items-center gap-1"
+          href={`/${currentLang}`}
+          className="hover:text-zinc-700 dark:hover:text-zinc-300 transition-colors"
         >
-          <span>←</span>
-          <span>{categoryLabels[product.category] || product.category}</span>
+          {dict.siteName}
         </Link>
-      </div>
+        <span aria-hidden="true">/</span>
+        {section ? (
+          <>
+            <Link
+              href={`/${currentLang}/${section}`}
+              className="hover:text-zinc-700 dark:hover:text-zinc-300 transition-colors"
+            >
+              {categoryLabel}
+            </Link>
+            <span aria-hidden="true">/</span>
+          </>
+        ) : null}
+        <span className="text-zinc-500 dark:text-zinc-400 line-clamp-1">{content.title}</span>
+      </nav>
 
       {/* Header Info */}
       <header className="mb-8">
@@ -178,6 +256,10 @@ export default async function ProductDetailPage({
 
         <p className="mt-4 text-sm sm:text-base text-zinc-500 dark:text-zinc-400 leading-relaxed">
           {content.summary}
+        </p>
+
+        <p className="mt-3 text-[11px] font-mono text-zinc-400 dark:text-zinc-500">
+          {dict.verifiedLabel} {product.releaseDate}
         </p>
       </header>
 
@@ -221,13 +303,27 @@ export default async function ProductDetailPage({
       )}
 
       {/* Top AdSense Banner */}
-      <AdSenseSlot slotId="post-top-content" />
+      <AdSenseSlot placement="post-top-content" />
 
       {/* Main Review Body */}
       <div className="text-sm sm:text-base leading-relaxed text-zinc-700 dark:text-zinc-300 space-y-6">
         <p className="whitespace-pre-line leading-relaxed">
           {content.description}
         </p>
+
+        {/* Additional editorial sections (how to choose, context, care) */}
+        {content.sections && content.sections.length > 0 && (
+          <section className="space-y-6">
+            {content.sections.map((sec, idx) => (
+              <div key={idx}>
+                <h2 className="text-base sm:text-lg font-semibold text-zinc-900 dark:text-zinc-100 mb-2 tracking-tight">
+                  {sec.heading}
+                </h2>
+                <p className="whitespace-pre-line leading-relaxed">{sec.body}</p>
+              </div>
+            ))}
+          </section>
+        )}
 
         {/* Recommended Example Items Grid (실물 추천 아이템 갤러리) */}
         {product.exampleItems && product.exampleItems.length > 0 && (
@@ -304,10 +400,31 @@ export default async function ProductDetailPage({
           <span className="font-semibold text-zinc-900 dark:text-zinc-100 mr-2">Note:</span>
           <span>{content.tips}</span>
         </div>
+
+        {/* FAQ */}
+        {content.faq && content.faq.length > 0 && (
+          <section className="my-10 pt-6 border-t border-zinc-200 dark:border-zinc-800">
+            <h2 className="text-xs font-mono uppercase tracking-wider text-zinc-400 dark:text-zinc-500 mb-4">
+              {dict.faqTitle}
+            </h2>
+            <dl className="space-y-4">
+              {content.faq.map((entry, idx) => (
+                <div key={idx}>
+                  <dt className="text-sm font-semibold text-zinc-900 dark:text-zinc-100 leading-snug">
+                    {entry.q}
+                  </dt>
+                  <dd className="mt-1 text-xs sm:text-sm text-zinc-600 dark:text-zinc-400 leading-relaxed">
+                    {entry.a}
+                  </dd>
+                </div>
+              ))}
+            </dl>
+          </section>
+        )}
       </div>
 
       {/* Middle In-Article AdSense Banner */}
-      <AdSenseSlot slotId="post-middle-content" />
+      <AdSenseSlot placement="post-middle-content" />
 
       {/* K-Trend Radar (K-Signal) funnel */}
       <SignalCTA lang={currentLang} />
@@ -324,8 +441,48 @@ export default async function ProductDetailPage({
         />
       )}
 
+      {/* How this article was researched + editorial links */}
+      <section className="my-10 p-5 rounded-xl border border-zinc-200/80 dark:border-zinc-800 bg-white dark:bg-zinc-900/20">
+        <h2 className="text-xs font-mono uppercase tracking-wider text-zinc-400 dark:text-zinc-500 mb-2">
+          {dict.aboutThisTitle}
+        </h2>
+        <p className="text-xs leading-relaxed text-zinc-500 dark:text-zinc-400">
+          {dict.aboutThisBody}
+        </p>
+        <p className="mt-3 flex flex-wrap items-center gap-3 text-[11px] font-mono text-zinc-500 dark:text-zinc-400">
+          <Link href="/about" className="hover:text-zinc-900 dark:hover:text-zinc-100 transition-colors">
+            About
+          </Link>
+          <span aria-hidden="true">·</span>
+          <Link
+            href="/editorial-policy"
+            className="hover:text-zinc-900 dark:hover:text-zinc-100 transition-colors"
+          >
+            {dict.editorialPolicyLabel}
+          </Link>
+          <span aria-hidden="true">·</span>
+          <Link href="/contact" className="hover:text-zinc-900 dark:hover:text-zinc-100 transition-colors">
+            {dict.contactLabel}
+          </Link>
+        </p>
+      </section>
+
+      {/* Related articles (internal linking) */}
+      {related.length > 0 && (
+        <section className="my-10 pt-6 border-t border-zinc-200 dark:border-zinc-800">
+          <h2 className="text-xs font-mono uppercase tracking-wider text-zinc-400 dark:text-zinc-500 mb-4">
+            {dict.relatedTitle}
+          </h2>
+          <div className="grid grid-cols-1 sm:grid-cols-3 gap-5">
+            {related.map((item) => (
+              <ProductCard key={item.id} product={item} lang={currentLang} />
+            ))}
+          </div>
+        </section>
+      )}
+
       {/* Bottom AdSense Banner */}
-      <AdSenseSlot slotId="post-bottom-content" />
+      <AdSenseSlot placement="post-bottom-content" />
     </article>
   );
 }

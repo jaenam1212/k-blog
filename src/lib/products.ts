@@ -1,5 +1,16 @@
 import { Locale } from './i18n';
 import { supabaseAuthHeaders } from './supabase-headers';
+import { normalizeCategory } from './categories';
+
+export interface FaqEntry {
+  q: string;
+  a: string;
+}
+
+export interface ContentSection {
+  heading: string;
+  body: string;
+}
 
 export interface LocalizedContent {
   title: string;
@@ -7,6 +18,10 @@ export interface LocalizedContent {
   description: string;
   tasteReview: string[];
   tips: string;
+  /** Optional extra editorial sections; rendered after the main body. */
+  sections?: ContentSection[];
+  /** Optional question & answer block; rendered with FAQPage structured data. */
+  faq?: FaqEntry[];
 }
 
 export interface ExampleItem {
@@ -258,7 +273,45 @@ export async function getProductBySlugAsync(slug: string): Promise<Product | und
 export async function getProductsByCategoryAsync(category?: string): Promise<Product[]> {
   const all = await fetchProductsFromDb();
   if (!category || category === 'all') return all;
-  return all.filter((p) => p.category === category);
+  const target = normalizeCategory(category);
+  if (!target) return [];
+  return all.filter((p) => normalizeCategory(p.category) === target);
+}
+
+/**
+ * Related articles for a post: same section, closest release dates first,
+ * topped up with other recent posts so every article links on to more reading.
+ */
+export function pickRelatedProducts(
+  all: Product[],
+  current: Product,
+  limit = 3
+): Product[] {
+  const section = normalizeCategory(current.category);
+  const currentTime = new Date(current.releaseDate || 0).getTime() || 0;
+  const others = all.filter((p) => p.slug !== current.slug);
+
+  const distance = (p: Product) =>
+    Math.abs((new Date(p.releaseDate || 0).getTime() || 0) - currentTime);
+
+  const sameSection = others
+    .filter((p) => section !== null && normalizeCategory(p.category) === section)
+    .sort((a, b) => distance(a) - distance(b));
+
+  const picked: Product[] = sameSection.slice(0, limit);
+  if (picked.length < limit) {
+    const taken = new Set(picked.map((p) => p.slug));
+    const filler = others
+      .filter((p) => !taken.has(p.slug))
+      .sort(
+        (a, b) =>
+          (new Date(b.releaseDate || 0).getTime() || 0) -
+          (new Date(a.releaseDate || 0).getTime() || 0)
+      )
+      .slice(0, limit - picked.length);
+    picked.push(...filler);
+  }
+  return picked;
 }
 
 export async function searchProductsAsync(query: string, lang: Locale = 'en'): Promise<Product[]> {

@@ -1,7 +1,8 @@
-import { notFound } from 'next/navigation';
+import { notFound, permanentRedirect } from 'next/navigation';
 import Link from 'next/link';
 import type { Metadata } from 'next';
 import { getProductsByCategoryAsync } from '@/lib/products';
+import { normalizeCategory } from '@/lib/categories';
 import { Locale, DICTIONARY, LOCALES } from '@/lib/i18n';
 import { siteUrl } from '@/lib/site';
 import { ProductCard } from '@/components/ProductCard';
@@ -86,6 +87,12 @@ export default async function CategoryPage({
   const currentLang = lang as Locale;
 
   if (!VALID_CATEGORIES.includes(category)) {
+    // Legacy / mistyped section slugs (e.g. /en/fashion) used to 404 even though
+    // the section exists. Send them to the canonical section instead.
+    const canonicalSection = normalizeCategory(category);
+    if (canonicalSection) {
+      permanentRedirect(`/${lang}/${canonicalSection}`);
+    }
     notFound();
   }
 
@@ -101,7 +108,13 @@ export default async function CategoryPage({
 
   const totalCount = allProducts.length;
   const totalPages = Math.ceil(totalCount / PAGE_SIZE) || 1;
-  const parsedPage = parseInt(page || '1', 10);
+  const rawPage = (page || '').trim();
+  const parsedPage = parseInt(rawPage || '1', 10);
+  // Out-of-range / malformed ?page= returns the last page again under a new URL.
+  // 404 keeps crawlers out of those duplicates.
+  if (rawPage && (isNaN(parsedPage) || parsedPage < 1 || parsedPage > totalPages)) {
+    notFound();
+  }
   const currentPage = Math.min(Math.max(1, isNaN(parsedPage) ? 1 : parsedPage), totalPages);
 
   const startIndex = (currentPage - 1) * PAGE_SIZE;
@@ -137,7 +150,7 @@ export default async function CategoryPage({
         category={category}
       />
 
-      <AdSenseSlot slotId="category-bottom-banner" />
+      <AdSenseSlot placement="category-bottom-banner" />
     </div>
   );
 }

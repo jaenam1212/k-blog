@@ -32,6 +32,14 @@ export const DICTIONARY: Record<Locale, Record<string, string>> = {
     signalTitle: '해외에 팔기 전에 읽는 한국 트렌드 주간 시그널',
     signalDesc: 'K-뷰티·K-패션·K-푸드에서 지금 무엇이 팔리는지, 가격이 어떻게 움직였는지, 다음 세일이 언제인지를 네이버 공식 데이터로 매주 계산합니다. 주간 랭킹과 세일 캘린더는 무료로 볼 수 있습니다.',
     signalCta: 'signal.k-trand.store 열기',
+    relatedTitle: '관련 글',
+    faqTitle: '자주 묻는 질문',
+    aboutThisTitle: '이 글은 어떻게 만들어졌나',
+    aboutThisBody:
+      '가격과 사양은 제조사 공지, 공식 브랜드 스토어, 국내 판매처 표시가를 같은 날 확인해 적었습니다. 확인한 값과 확인 날짜를 글 안에 함께 남기고, 이후에 바뀐 내용은 다시 확인해 갱신합니다. 본문은 편집 데스크가 정리했으며 제휴 수수료는 가격이나 평가에 영향을 주지 않습니다.',
+    verifiedLabel: '가격 확인일',
+    contactLabel: '문의',
+    editorialPolicyLabel: '편집 원칙',
   },
   en: {
     siteName: 'K-Trend Archive',
@@ -55,6 +63,14 @@ export const DICTIONARY: Record<Locale, Record<string, string>> = {
     signalTitle: 'The weekly Korean trend signal, read before you sell abroad',
     signalDesc: 'What is actually selling in K-beauty, K-fashion and K-food, how prices moved, and when the next sale starts — recalculated every week from Naver\'s official data. Weekly rankings and the sale calendar are free.',
     signalCta: 'Open signal.k-trand.store',
+    relatedTitle: 'Related articles',
+    faqTitle: 'Frequently asked questions',
+    aboutThisTitle: 'How this article was researched',
+    aboutThisBody:
+      'Prices and specifications were checked on the same day against manufacturer announcements, official brand stores and Korean retail listings. Each figure keeps the date it was verified, and figures that change are re-checked before the article is updated. The archive is written and edited by our editorial desk; affiliate commissions never influence the price we report or the verdict we give.',
+    verifiedLabel: 'Prices checked',
+    contactLabel: 'Contact',
+    editorialPolicyLabel: 'Editorial Policy',
   },
   ja: {
     siteName: 'K-Trend Archive',
@@ -78,6 +94,14 @@ export const DICTIONARY: Record<Locale, Record<string, string>> = {
     signalTitle: '海外で売る前に読む、韓国トレンドの週次シグナル',
     signalDesc: 'Kビューティー・Kファッション・Kフードで今なにが売れているか、価格がどう動いたか、次のセールがいつかをNAVER公式データから毎週計算します。週次ランキングとセールカレンダーは無料です。',
     signalCta: 'signal.k-trand.store を開く',
+    relatedTitle: '関連記事',
+    faqTitle: 'よくある質問',
+    aboutThisTitle: 'この記事の調べ方',
+    aboutThisBody:
+      '価格と仕様は、メーカー発表・公式ブランドストア・韓国国内販売店の表示価格を同じ日に確認して記載しています。確認した価格には確認日を残し、変動する数字は更新前に再確認します。記事は編集デスクが執筆・編集しており、アフィリエイト報酬が価格や評価に影響することはありません。',
+    verifiedLabel: '価格確認日',
+    contactLabel: 'お問い合わせ',
+    editorialPolicyLabel: '編集方針',
   },
   zh: {
     siteName: 'K-Trend Archive',
@@ -101,5 +125,13 @@ export const DICTIONARY: Record<Locale, Record<string, string>> = {
     signalTitle: '卖到海外之前该读的韩国趋势周报',
     signalDesc: 'K美妆、K时尚、K食品现在什么在卖、价格怎么变动、下一次大促何时开始，每周用NAVER官方数据重新计算。周榜与促销日历免费查看。',
     signalCta: '打开 signal.k-trand.store',
+    relatedTitle: '相关文章',
+    faqTitle: '常见问题',
+    aboutThisTitle: '这篇文章是怎么做出来的',
+    aboutThisBody:
+      '价格与规格在同一天对照厂商公告、品牌官方商店与韩国国内零售页面确认后写入，文中保留核对日期，会变动的数字在更新前重新核对。文章由编辑台撰写与审校，联盟佣金不影响我们标注的价格与结论。',
+    verifiedLabel: '价格核对日',
+    contactLabel: '联系我们',
+    editorialPolicyLabel: '编辑方针',
   },
 };

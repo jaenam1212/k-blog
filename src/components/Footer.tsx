@@ -49,6 +49,14 @@ export function Footer({ lang }: { lang: Locale }) {
             <Link href="/terms" className="hover:text-zinc-800 dark:hover:text-zinc-200 transition-colors">
               Terms
             </Link>
+            <span>·</span>
+            <Link href="/editorial-policy" className="hover:text-zinc-800 dark:hover:text-zinc-200 transition-colors">
+              {dict.editorialPolicyLabel}
+            </Link>
+            <span>·</span>
+            <Link href="/contact" className="hover:text-zinc-800 dark:hover:text-zinc-200 transition-colors">
+              {dict.contactLabel}
+            </Link>
           </div>
 
           <div className="flex flex-wrap items-center gap-3 text-[10px] font-mono text-zinc-400">

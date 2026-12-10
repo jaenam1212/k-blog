@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import { Product } from '@/lib/products';
+import { normalizeCategory } from '@/lib/categories';
 import { Locale, DICTIONARY } from '@/lib/i18n';
 
 export function ProductCard({ product, lang }: { product: Product; lang: Locale }) {
@@ -12,6 +13,8 @@ export function ProductCard({ product, lang }: { product: Product; lang: Locale 
     'k-fashion': dict.kFashion,
     tech: dict.tech,
   };
+  const categoryKey = normalizeCategory(product.category);
+  const categoryLabel = categoryKey ? categoryLabels[categoryKey] || categoryKey : product.category;
 
   return (
     <article className="group flex flex-col justify-between p-5 rounded-xl border border-zinc-200/90 dark:border-zinc-800 bg-white dark:bg-zinc-900/30 hover:border-zinc-400 dark:hover:border-zinc-600 transition-all">
@@ -37,7 +40,7 @@ export function ProductCard({ product, lang }: { product: Product; lang: Locale 
         <div className="flex flex-wrap items-center gap-x-2 gap-y-0.5 text-[11px] font-mono text-zinc-400 dark:text-zinc-500 mb-2">
           <span className="whitespace-nowrap">{product.store}</span>
           <span className="text-zinc-300 dark:text-zinc-700 select-none">·</span>
-          <span className="whitespace-nowrap">{categoryLabels[product.category] || product.category}</span>
+          <span className="whitespace-nowrap">{categoryLabel}</span>
           <span className="text-zinc-300 dark:text-zinc-700 select-none">·</span>
           <span className="whitespace-nowrap">{product.releaseDate}</span>
         </div>

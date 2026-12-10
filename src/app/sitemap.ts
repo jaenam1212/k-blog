@@ -23,6 +23,16 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
 
   const entries: MetadataRoute.Sitemap = [];
 
+  // Editorial / trust pages (single copy each, English canonical)
+  for (const page of ['/about', '/editorial-policy', '/contact', '/privacy', '/terms']) {
+    entries.push({
+      url: `${baseUrl}${page}`,
+      lastModified: new Date(),
+      changeFrequency: 'monthly',
+      priority: 0.5,
+    });
+  }
+
   // Home & category pages for all supported languages
   for (const lang of LOCALES) {
     entries.push({

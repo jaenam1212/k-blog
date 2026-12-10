@@ -12,7 +12,7 @@ export default function TermsPage() {
         Terms of Service
       </h1>
       <p className="mt-2 text-sm text-zinc-500 font-mono">
-        Effective date: November 11, 2026
+        Effective date: November 11, 2026 · Last updated: December 10, 2026
       </p>
 
       <div className="mt-8 space-y-6 text-sm leading-relaxed text-zinc-700 dark:text-zinc-300">
@@ -40,6 +40,48 @@ export default function TermsPage() {
           </h2>
           <p>
             All original editorial content, curation analysis, and site layout are the property of K-Trend Archive. Brand names, logos, and product photographs belong to their respective trademark and copyright holders and are cited under fair use for commentary and identification.
+          </p>
+        </section>
+
+        <section>
+          <h2 className="text-lg font-semibold text-zinc-900 dark:text-zinc-100 mb-2">
+            4. Third-Party Links and Affiliate Links
+          </h2>
+          <p>
+            Articles link to Korean retailers and brand stores, some of them through affiliate
+            programmes that pay the site a commission on a purchase. Those links are labelled, and
+            the retailer&apos;s own terms, price and return policy apply to anything you buy there.
+            We are not the seller and cannot process an order, a refund or a warranty claim.
+          </p>
+        </section>
+
+        <section>
+          <h2 className="text-lg font-semibold text-zinc-900 dark:text-zinc-100 mb-2">
+            5. Limitation of Liability
+          </h2>
+          <p>
+            The site is provided without warranties of any kind. To the extent permitted by law,
+            K-Trend Archive is not liable for any loss arising from use of the site or reliance on
+            an article, including a decision made on the basis of a price, a specification or an
+            availability note that has since changed.
+          </p>
+        </section>
+
+        <section>
+          <h2 className="text-lg font-semibold text-zinc-900 dark:text-zinc-100 mb-2">
+            6. Changes and Governing Law
+          </h2>
+          <p>
+            These terms may be updated as the site changes; the effective date above is revised
+            when they are. Continued use after a change means you accept the updated terms. These
+            terms are governed by the laws of the Republic of Korea, and questions can be sent to{' '}
+            <a
+              href="mailto:contact@k-trand.store"
+              className="font-mono text-zinc-900 dark:text-zinc-100 underline hover:no-underline"
+            >
+              contact@k-trand.store
+            </a>
+            .
           </p>
         </section>
       </div>

@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import type { Metadata } from 'next';
+import { notFound } from 'next/navigation';
 import { fetchProductsFromDb } from '@/lib/products';
 import { Locale, DICTIONARY, LOCALES } from '@/lib/i18n';
 import { siteUrl } from '@/lib/site';
@@ -65,7 +66,15 @@ export default async function HomePage({
   const allProducts = await fetchProductsFromDb();
   const totalCount = allProducts.length;
   const totalPages = Math.ceil(totalCount / PAGE_SIZE) || 1;
-  const parsedPage = parseInt(page || '1', 10);
+
+  const rawPage = (page || '').trim();
+  const parsedPage = parseInt(rawPage || '1', 10);
+  // An out-of-range or malformed ?page= used to render the last page again under
+  // a different URL: same HTML, a self-referencing canonical and endless
+  // duplicates for crawlers. It is now a 404.
+  if (rawPage && (isNaN(parsedPage) || parsedPage < 1 || parsedPage > totalPages)) {
+    notFound();
+  }
   const currentPage = Math.min(Math.max(1, isNaN(parsedPage) ? 1 : parsedPage), totalPages);
 
   const startIndex = (currentPage - 1) * PAGE_SIZE;
@@ -143,7 +152,7 @@ export default async function HomePage({
       </section>
 
       {/* AdSense In-feed Ad Banner */}
-      <AdSenseSlot slotId="home-feed-banner" />
+      <AdSenseSlot placement="home-feed-banner" />
     </div>
   );
 }

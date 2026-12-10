@@ -19,6 +19,10 @@ export const metadata: Metadata = {
   verification: {
     google: process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION || undefined,
   },
+  other: {
+    // AdSense site ownership signal (matches the ads.txt publisher id).
+    'google-adsense-account': 'ca-pub-9313918070358284',
+  },
 };
 
 export default function RootLayout({
@@ -31,11 +35,12 @@ export default function RootLayout({
       <head>
         <link rel="describedby" href="/llms.txt" />
         <link rel="service-desc" href="/api/mcp" />
-        <Script
+        {/* AdSense loader, served in the initial HTML so the publisher snippet is
+            verifiable by the AdSense crawler. */}
+        <script
           async
           src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9313918070358284"
           crossOrigin="anonymous"
-          strategy="afterInteractive"
         />
       </head>
       <body className="min-h-screen bg-white dark:bg-zinc-950 text-zinc-900 dark:text-zinc-100 antialiased selection:bg-zinc-200 dark:selection:bg-zinc-800">

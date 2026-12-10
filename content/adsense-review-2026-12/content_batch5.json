@@ -1,0 +1,341 @@
+{
+  "guanggunjie-1111-tech-gadgets-must-buy-list": {
+    "ko": {
+      "sections": [
+        {
+          "heading": "GaN 충전기와 무선 충전 스탠드, 스펙에서 갈리는 지점",
+          "body": "GaN 충전기는 '몇 W'보다 '무엇을 지원하는 PD 프로토콜'이 중요합니다. 노트북을 함께 충전하려면 USB-C PD 3.0 65W 이상이 기준이고, 갤럭시 계열은 PPS 지원 여부에 따라 고속 충전 속도가 달라집니다. 여러 기기를 동시에 꽂을 때는 총 출력이 나뉘므로, 65W 2포트 제품이라면 노트북 한 대에 45W, 폰에 20W가 배분되는 식입니다. 멀티탭 없이 쓰려는 목적이라면 플러그가 접이식인지, 국가별 어댑터가 필요한지도 확인하세요. 맥세이프 3-in-1 스탠드는 아이폰·워치·버즈를 동시에 올리는 구성이라, 워치 충전부가 자석식인지 핀식인지와 스탠드 하중(아이패드 거치 겸용인지)을 보면 실사용 차이가 납니다.",
+          "body2": ""
+        },
+        {
+          "heading": "직구 결제에서 실제로 아끼는 부분",
+          "body": "해외 결제에서 손해를 보는 지점은 대부분 환전입니다. 결제 화면에서 원화 결제를 선택하면 해외 가맹점이 원화로 바꿔 청구하는 과정에서 수수료가 한 번 더 붙으므로, 달러(USD) 결제를 선택하는 편이 낫습니다. 국내 간편결제사는 30달러 이상 결제에 4~6달러 즉시 할인을 걸기도 하지만 선착순·1인 1회 조건이 붙으므로, 쿠폰을 적용했는지 결제 직전 화면에서 확인해야 합니다. 관세는 미화 150달러(미국발 200달러)까지 면제되지만, 한 주문이 아닌 같은 날 여러 주문은 합산될 수 있어 한도를 넘기면 부가세와 관세가 함께 붙습니다. 이 글은 11월 11일 행사 기준이며, 지금은 해당 쿠폰이 종료됐을 수 있으니 결제 전 조건을 다시 확인하세요.",
+          "body2": ""
+        }
+      ],
+      "faq": [
+        {
+          "q": "노트북까지 충전하려면 몇 W를 골라야 하나요?",
+          "a": "USB-C PD 3.0 65W 이상이 기준입니다. 여러 기기를 동시에 연결하면 출력이 나뉘므로, 노트북과 폰을 함께 쓴다면 65W 2포트 이상을 권합니다."
+        },
+        {
+          "q": "관부가세는 얼마까지 면제되나요?",
+          "a": "미화 150달러(미국발은 200달러)까지 면제됩니다. 같은 날 여러 건을 주문하면 합산 과세될 수 있으니 한 주문으로 묶는 편이 안전합니다."
+        },
+        {
+          "q": "결제 통화는 무엇으로 해야 하나요?",
+          "a": "달러(USD)로 결제하세요. 원화 결제를 선택하면 해외 가맹점 측 환전 수수료가 한 번 더 붙어 3~8% 차이가 날 수 있습니다."
+        }
+      ]
+    },
+    "en": {
+      "sections": [
+        {
+          "heading": "Where GaN chargers and charging stands actually differ",
+          "body": "With a GaN charger the wattage matters less than which PD profile it supports. To charge a laptop alongside a phone you want USB-C PD 3.0 at 65 W or more, and for Galaxy phones the presence of PPS changes how fast fast-charging actually is. Plug several devices into one charger and the total is split — a 65 W two-port unit typically gives 45 W to a laptop and 20 W to a phone. If the point is replacing a power strip, check whether the pins fold and whether you need a plug adapter for your country. On a three-in-one MagSafe stand, the differences that matter in daily use are whether the watch charger is magnetic or pinned, and what the stand's load rating is if you plan to rest a tablet on it.",
+          "body2": ""
+        },
+        {
+          "heading": "Where cross-border checkout actually saves money",
+          "body": "Most of the loss in an overseas purchase is currency conversion. Choosing to pay in won means the overseas merchant converts it and charges you for the conversion, so checkout in USD instead. Korean payment wallets sometimes run a 4 to 6 dollar instant discount over 30 dollars, but with limited quantities and one use per person, so confirm on the final screen that the coupon applied. Korea waives duty and VAT up to 150 USD per order (200 USD for shipments from the United States), but several orders placed on the same day can be combined for assessment — keep it to one order. This guide reflects the 11 November sale; the coupons may well have expired, so re-check the terms before paying.",
+          "body2": ""
+        }
+      ],
+      "faq": [
+        {
+          "q": "What wattage do I need to charge a laptop too?",
+          "a": "USB-C PD 3.0 at 65 W or higher. Output is shared across ports, so for a laptop and a phone together choose a 65 W unit with at least two ports."
+        },
+        {
+          "q": "How much can I import duty-free?",
+          "a": "Up to 150 USD per order, or 200 USD for shipments from the United States. Orders placed on the same day can be combined, so keep it to a single order."
+        },
+        {
+          "q": "Which currency should I pay in?",
+          "a": "Pay in USD. Choosing won adds a conversion step at the overseas merchant, which can cost 3 to 8 per cent."
+        }
+      ]
+    },
+    "ja": {
+      "sections": [
+        {
+          "heading": "GaN充電器とワイヤレススタンド、スペックの分かれ目",
+          "body": "GaN充電器は「何Wか」より「どのPD規格に対応するか」が重要です。ノートPCも充電するならUSB-C PD 3.0の65W以上が目安で、Galaxy系はPPS対応かどうかで急速充電の実速が変わります。複数機器を同時に挿すと出力は分割され、65Wの2ポートならノートPCに45W、スマホに20Wという配分になります。電源タップをなくすのが目的なら、プラグが折りたたみ式か、国別の変換プラグが必要かを確認してください。3in1 MagSafeスタンドは、ウォッチ充電部がマグネット式かピン式か、タブレットを置くなら耐荷重がいくつかで実用差が出ます。",
+          "body2": ""
+        },
+        {
+          "heading": "海外決済で実際に得する部分",
+          "body": "海外通販で損をするのはほとんどが為替です。ウォン決済を選ぶと海外加盟店側で両替され手数料が上乗せされるため、米ドル決済のほうが安く済みます。韓国の簡易決済は30ドル以上の支払いに4〜6ドルの即時割引を行うことがありますが、先着順・1人1回の条件があるので、確定画面でクーポンが適用されたか確認を。韓国の免税限度は1注文あたり150ドル（米国発は200ドル）ですが、同日の複数注文は合算されることがあるため1注文にまとめるのが安全です。この記事は11月11日時点の内容で、クーポンは終了している可能性があるため支払い前に条件を再確認してください。",
+          "body2": ""
+        }
+      ],
+      "faq": [
+        {
+          "q": "ノートPCも充電するには何W必要？",
+          "a": "USB-C PD 3.0の65W以上が目安です。ポート間で出力が分かれるため、PCとスマホを同時なら65W・2ポート以上を選んでください。"
+        },
+        {
+          "q": "関税・付加価値税の免税限度は？",
+          "a": "1注文あたり150ドル（米国発は200ドル）までです。同日の複数注文は合算されることがあるので、1注文にまとめるのが安全です。"
+        },
+        {
+          "q": "決済通貨はどれがいい？",
+          "a": "米ドル決済です。ウォン決済は海外加盟店での両替が入り、3〜8%程度の差が出ることがあります。"
+        }
+      ]
+    },
+    "zh": {
+      "sections": [
+        {
+          "heading": "GaN充电器和无线充电支架，差别在规格上",
+          "body": "GaN充电器看的不只是「多少W」，更是「支持哪种PD协议」。要同时给笔记本充电，USB-C PD 3.0 65W以上是基准；三星Galaxy是否支持PPS会直接影响快充速度。多口同时插时总功率会被拆分——65W双口通常是笔记本45W、手机20W。如果目的是省掉插线板，还要看插脚是否可折叠、是否需要转换插头。三合一MagSafe支架的实用差别在于手表充电是磁吸还是触点，以及支架承重够不够（想顺手放平板的话）。",
+          "body2": ""
+        },
+        {
+          "heading": "跨境结算里真正省钱的地方",
+          "body": "海淘的损失大多来自换汇。结账时选用韩元，海外商家会再换一次并加手续费，所以选美元结算更省。韩国支付渠道常有满30美元减4~6美元的即时优惠，但限名额、每人一次，要在付款确认页确认优惠是否真的生效。韩国免税额度为每单150美元（美国发货200美元），但同一天的多笔订单可能合并计税，建议合成一单。本文基于11月11日活动，优惠券可能已经结束，付款前请重新确认条件。"
+        }
+      ],
+      "faq": [
+        {
+          "q": "要充笔记本需要多少W？",
+          "a": "USB-C PD 3.0 65W以上。多口同时用功率会分摊，笔记本+手机一起用建议65W双口以上。"
+        },
+        {
+          "q": "免税额度是多少？",
+          "a": "每单150美元（美国发货200美元）。同一天多笔订单可能合并计算，最好合并成一单。"
+        },
+        {
+          "q": "结算货币选哪个？",
+          "a": "选美元。选韩元会多一次换汇，可能相差3~8%。"
+        }
+      ]
+    }
+  },
+  "coupang-wow-mega-sale-goldbox-top-deals-2026": {
+    "ko": {
+      "sections": [
+        {
+          "heading": "골드박스와 카드 청구할인의 구조",
+          "body": "쿠팡의 골드박스는 매일 아침 7시에 열리는 하루 한정 특가로, 수량이 정해져 있어 인기 품목은 오전에 소진됩니다. 여기에 카드사 청구할인과 와우 회원 쿠폰이 겹치면 체감가가 크게 내려가는데, 문제는 할인이 '즉시할인'인지 '청구할인'인지입니다. 즉시할인은 결제 화면 금액이 바로 줄지만, 청구할인은 카드 결제일에 빠지므로 결제 전 금액만 보고 판단하면 실제보다 비싸게 느껴질 수 있습니다. 카드 청구할인은 전월 실적과 1인당 한도 조건이 붙으므로, 신청 전에 내 카드가 조건을 채우는지 확인하는 것이 먼저입니다.",
+          "body2": ""
+        },
+        {
+          "heading": "신선식품과 가전을 함께 살 때의 판단 기준",
+          "body": "로켓프레시 신선식품은 새벽배송이라는 편의가 가격에 포함돼 있어, 같은 등급의 한우라도 마트보다 저렴하다고 단정하기 어렵습니다. 비교할 때는 ① 등급과 부위 표기 ② 원산지 ③ 100g당 단가 세 가지를 맞춰 놓고 봐야 하고, 1등급 한우라도 부위에 따라 값 차이가 큽니다. 가습기 같은 계절 가전은 정격 출력과 물탱크 용량, 필터 소모품 가격을 함께 봐야 총비용이 보입니다. 이 글은 11월 와우 메가세일 기준이며, 지금은 행사 구성이 바뀌었을 수 있으니 장바구니에 담아둔 품목의 현재가를 다시 확인하세요.",
+          "body2": ""
+        }
+      ],
+      "faq": [
+        {
+          "q": "골드박스는 언제 열리나요?",
+          "a": "매일 아침 7시에 열리고 수량이 한정되어 있습니다. 인기 신선식품과 가전은 오전에 소진되는 경우가 많습니다."
+        },
+        {
+          "q": "카드 할인은 어떻게 적용되나요?",
+          "a": "즉시할인은 결제 금액에서 바로 빠지고, 청구할인은 카드 대금 청구 시 반영됩니다. 청구할인은 전월 실적과 1인당 한도 조건이 있으니 카드사 안내를 확인하세요."
+        },
+        {
+          "q": "한우 가격은 어떻게 비교해야 하나요?",
+          "a": "등급·부위·원산지를 맞춘 뒤 100g당 단가로 비교하세요. 같은 1등급이라도 부위에 따라 가격 차이가 큽니다."
+        }
+      ]
+    },
+    "en": {
+      "sections": [
+        {
+          "heading": "How Goldbox and card rebates actually stack",
+          "body": "Goldbox is Coupang's daily 7 a.m. deal window with fixed quantities, which is why popular groceries are gone by mid-morning. Card rebates and WOW membership coupons can push the effective price down a lot, but read which kind of discount you are getting: an instant discount reduces the amount at checkout, while a statement rebate is applied when the card bill is issued. Judged on the checkout page alone, a statement rebate makes the purchase look more expensive than it is. Statement rebates usually carry a minimum spend last month and a per-person cap, so check your card meets the conditions before counting the discount.",
+          "body2": ""
+        },
+        {
+          "heading": "Buying fresh food and appliances in the same order",
+          "body": "Rocket Fresh bakes the convenience of dawn delivery into the price, so it is not automatically cheaper than a supermarket for the same grade of beef. Compare on three things that must match: grade and cut, country of origin, and price per 100 g — even within grade 1, the cut swings the price widely. For seasonal appliances such as a humidifier, the total cost is the unit plus tank capacity and the price of replacement filters, not the sticker. This article reflects the November WOW Mega Sale; the promotion will have changed, so re-check the current price of anything sitting in your cart.",
+          "body2": ""
+        }
+      ],
+      "faq": [
+        {
+          "q": "When does Goldbox open?",
+          "a": "Every morning at 7 a.m., in limited quantities. Popular fresh food and appliances often sell out during the morning."
+        },
+        {
+          "q": "How do the card discounts apply?",
+          "a": "An instant discount comes off the checkout amount; a statement rebate appears on the card bill later. Rebates usually require a minimum spend last month and have a per-person cap."
+        },
+        {
+          "q": "How should Hanwoo prices be compared?",
+          "a": "Match grade, cut and origin first, then compare price per 100 g. Within the same grade, the cut changes the price substantially."
+        }
+      ]
+    },
+    "ja": {
+      "sections": [
+        {
+          "heading": "ゴールドボックスとカード請求割引の仕組み",
+          "body": "クーパンのゴールドボックスは毎朝7時に開く1日限定の特価で、数量が決まっているため人気の生鮮品は午前中に売り切れます。ここにカード会社の請求割引やWOW会員クーポンが重なると体感価格は大きく下がりますが、注意したいのは「即時割引」か「請求割引」かです。即時割引は決済画面の金額がその場で下がり、請求割引はカード請求時に反映されます。決済画面の金額だけで判断すると、実際より高く感じることがあります。請求割引は前月利用額や1人あたり上限の条件があるので、まず自分のカードが条件を満たすか確認してください。",
+          "body2": ""
+        },
+        {
+          "heading": "生鮮食品と家電を同時に買うときの判断基準",
+          "body": "ロケットフレッシュは翌朝配送という便利さが価格に含まれているため、同じ等級の韓牛でもスーパーより必ず安いとは限りません。比較するときは、①等級と部位の表示 ②原産地 ③100gあたりの単価、の3つを揃えて見る必要があります。同じ1等級でも部位で価格差が大きいためです。加湿器のような季節家電は、定格出力とタンク容量、交換フィルターの価格まで含めて総コストを見てください。この記事は11月のWOWメガセール時点の内容で、現在は内容が変わっている可能性があるため、カートの商品の現在価格を再確認してください。",
+          "body2": ""
+        }
+      ],
+      "faq": [
+        {
+          "q": "ゴールドボックスはいつ開きますか？",
+          "a": "毎朝7時に数量限定で開きます。人気の生鮮品や家電は午前中に売り切れることが多いです。"
+        },
+        {
+          "q": "カード割引はどう適用されますか？",
+          "a": "即時割引は決済金額からその場で引かれ、請求割引はカード請求時に反映されます。請求割引は前月実績と上限の条件を確認してください。"
+        },
+        {
+          "q": "韓牛の価格はどう比べますか？",
+          "a": "等級・部位・原産地を揃えたうえで100g単価で比較します。同じ等級でも部位で大きく変わります。"
+        }
+      ]
+    },
+    "zh": {
+      "sections": [
+        {
+          "heading": "Goldbox与信用卡返现的结构",
+          "body": "Goldbox是Coupang每天早上7点开放的一日特价，数量固定，所以热门生鲜上午就会卖完。再叠上信用卡返现和WOW会员券，实付价会低不少，但要分清是「立减」还是「账单返现」：立减在结算页当场减掉，账单返现要等信用卡出账才体现。只看结算页金额，账单返现会让人觉得比实际更贵。账单返现通常有上月消费门槛和每人上限，先确认自己的卡是否满足再算这笔优惠。",
+          "body2": ""
+        },
+        {
+          "heading": "生鲜和家电一起买时怎么判断",
+          "body": "Rocket Fresh把「凌晨送达」的便利算进了价格，同等级的韩牛不一定比超市便宜。比较时三件事必须对齐：等级与部位、原产地、每100克单价——同样是1等级，部位不同价格差很大。加湿器这类季节家电要看额定功率、水箱容量和滤芯耗材价格，才是总成本。本文基于11月的WOW大促，现在活动内容可能已变，购物车里的商品请重新确认当前价。"
+        }
+      ],
+      "faq": [
+        {
+          "q": "Goldbox什么时候开放？",
+          "a": "每天早上7点，限量供应。热门生鲜和家电常在上午售罄。"
+        },
+        {
+          "q": "信用卡优惠怎么生效？",
+          "a": "立减在结算金额里当场扣掉，账单返现等出账时体现。返现通常有上月消费门槛和每人上限。"
+        },
+        {
+          "q": "韩牛价格怎么比？",
+          "a": "先对齐等级、部位、原产地，再比每100克单价。同等级不同部位差价很大。"
+        }
+      ]
+    }
+  },
+  "musinsa-black-friday-2026-outerwear-best-picks": {
+    "ko": {
+      "sections": [
+        {
+          "heading": "무신사 세일의 쿠폰 구조와 사이즈 선점",
+          "body": "무신사 세일은 '정가 인하'보다 '쿠폰 중첩'으로 가격이 내려가는 구조입니다. 브랜드 데이 쿠폰, 회원 등급 쿠폰, 결제수단 할인이 각각 조건이 달라 겹치지 않는 조합이 있으므로, 장바구니에 담아 두고 결제 직전에 적용 가능한 쿠폰만 남기는 편이 빠릅니다. 자정에 쿠폰이 리셋되는 시간대에는 인기 사이즈가 먼저 사라지므로, 사이즈를 정했다면 쿠폰을 기다리기보다 재고를 먼저 확보하는 쪽이 실속입니다. 아우터는 특히 L·XL이 먼저 품절되고, 컬러는 블랙·차콜이 마지막까지 남는 경향이 있어 원하는 조합이 있으면 순서를 정해 두는 것이 좋습니다.",
+          "body2": ""
+        },
+        {
+          "heading": "코트·패딩·레더자켓, 무엇을 먼저 사야 하나",
+          "body": "겨울 아우터는 용도가 겹치지 않게 사는 것이 핵심입니다. 출근과 외출을 함께 커버하려면 코트 한 벌이 먼저이고, 코트 안에 넣을 얇은 패딩이나 조끼를 두 번째로, 레더자켓은 가을과 초겨울용으로 세 번째입니다. 코트는 원단 혼용률(울 70% 이상이면 보온과 형태 유지가 안정적)과 실측 총장을, 패딩은 충전재 종류와 충전량을, 레더는 가죽 종류와 안감 두께를 각각 확인하세요. 이 글은 11월 세일 기준이므로 지금의 할인율과 재고는 다를 수 있습니다. 구매 전 상품 페이지의 현재가와 사이즈 표를 다시 확인하는 것이 안전합니다.",
+          "body2": ""
+        }
+      ],
+      "faq": [
+        {
+          "q": "쿠폰은 언제 리셋되나요?",
+          "a": "자정에 선착순 랜덤 쿠폰과 브랜드 데이 쿠폰이 리셋되는 구조입니다. 인기 사이즈는 그 전에 품절될 수 있어, 사이즈를 정했다면 재고를 먼저 확보하는 편이 낫습니다."
+        },
+        {
+          "q": "겨울 아우터는 어떤 순서로 사는 게 좋나요?",
+          "a": "출퇴근과 외출을 모두 커버하는 코트를 먼저, 코트 안에 넣을 경량 패딩·조끼를 두 번째, 레더자켓을 세 번째로 권합니다."
+        },
+        {
+          "q": "코트 원단은 무엇을 봐야 하나요?",
+          "a": "울 함량 70% 이상이면 보온과 형태 유지가 안정적입니다. 여기에 실측 총장과 어깨 폭을 자신의 체형과 비교해 고르세요."
+        }
+      ]
+    },
+    "en": {
+      "sections": [
+        {
+          "heading": "How Musinsa sale pricing is built, and why sizes go first",
+          "body": "Musinsa discounts stack coupons rather than cut list prices: brand-day coupons, membership-tier coupons and payment-method discounts each carry different conditions, and not every combination is allowed. Load the cart first, then strip it down to the coupons that actually apply. When coupons reset at midnight the popular sizes disappear faster than the discounts appear, so once you know your size, securing stock beats waiting for another coupon. On outerwear, L and XL go first and black or charcoal tends to survive longest — decide the order you want before the window opens.",
+          "body2": ""
+        },
+        {
+          "heading": "Coat, puffer or leather jacket — what to buy first",
+          "body": "Winter outerwear should not overlap in purpose. A coat covers work and weekends, so it comes first; a light puffer or vest to wear inside that coat comes second; a leather jacket is a late-autumn and early-winter piece, third. For a coat, check the wool content (70% or more keeps warmth and shape stable) and the measured length; for a puffer, the fill type and amount; for leather, the hide and how thick the lining is. This article reflects the November sale, so current discounts and stock will differ — check the live price and size chart on the product page before buying.",
+          "body2": ""
+        }
+      ],
+      "faq": [
+        {
+          "q": "When do the coupons reset?",
+          "a": "Random first-come coupons and brand-day coupons reset at midnight. Popular sizes can sell out before then, so if you know your size, take the stock first."
+        },
+        {
+          "q": "In what order should I buy winter outerwear?",
+          "a": "A coat that covers both work and weekends first, a light puffer or vest to layer under it second, a leather jacket third."
+        },
+        {
+          "q": "What should I check in a coat's fabric?",
+          "a": "A wool content of 70% or more keeps warmth and shape predictable. Then compare the measured length and shoulder width against your own frame."
+        }
+      ]
+    },
+    "ja": {
+      "sections": [
+        {
+          "heading": "ムシンサのセール価格の作りと、サイズが先に消える理由",
+          "body": "ムシンサの安さは定価引き下げではなくクーポンの重ね掛けで作られます。ブランドデイクーポン、会員ランククーポン、決済手段の割引はそれぞれ条件が違い、併用できない組み合わせもあります。先にカートに入れ、使えるクーポンだけを残すほうが早いです。深夜0時にクーポンがリセットされる時間帯は、割引が出るより先に人気サイズが消えます。サイズが決まっているなら、クーポンを待つより在庫を押さえるほうが得です。アウターはL・XLが先になくなり、ブラックやチャコールが最後まで残る傾向があるので、欲しい組み合わせの順番を先に決めておきましょう。",
+          "body2": ""
+        },
+        {
+          "heading": "コート・ダウン・レザージャケット、どれから買うか",
+          "body": "冬のアウターは用途が重ならないように買うのが原則です。通勤と休日を兼ねるならコートが最初、そのコートの中に着る薄手ダウンやベストが二番目、レザージャケットは秋から初冬向けで三番目です。コートは混率（ウール70%以上なら保温と形の保持が安定）と実寸の着丈、ダウンは中綿の種類と量、レザーは革の種類と裏地の厚みをそれぞれ確認してください。この記事は11月のセール時点の内容なので、現在の割引率と在庫は異なります。購入前に商品ページの現在価格とサイズ表を再確認してください。",
+          "body2": ""
+        }
+      ],
+      "faq": [
+        {
+          "q": "クーポンはいつリセットされますか？",
+          "a": "深夜0時に先着ランダムクーポンとブランドデイクーポンがリセットされます。人気サイズはそれ以前に売り切れることがあるため、サイズが決まっていれば在庫を先に押さえてください。"
+        },
+        {
+          "q": "冬のアウターはどの順番で買うべき？",
+          "a": "通勤と休日を兼ねるコートが最初、コートの中に着る軽量ダウンやベストが二番目、レザージャケットが三番目です。"
+        },
+        {
+          "q": "コートの生地は何を見ますか？",
+          "a": "ウール混率70%以上なら保温と形の保持が安定します。そのうえで実寸の着丈と肩幅を自分の体型と比べて選んでください。"
+        }
+      ]
+    },
+    "zh": {
+      "sections": [
+        {
+          "heading": "Musinsa大促的定价逻辑，以及为什么尺码先没",
+          "body": "Musinsa的便宜不是降定价，而是券叠券：品牌日券、会员等级券、支付方式优惠各有条件，还有些组合不能并用。先把商品放进购物车，再删到只剩真正能用的券。午夜零点券会重置，而热门尺码比折扣消失得更早，尺码确定了就先锁库存，别等下一张券。外套里L、XL最先卖完，黑色和炭灰通常撑到最后，想要的组合提前排好顺序。",
+          "body2": ""
+        },
+        {
+          "heading": "大衣、羽绒、皮夹克，先买哪个",
+          "body": "冬季外套不要功能重叠。能兼顾通勤和周末的大衣排第一，塞进大衣里的轻薄羽绒或马甲排第二，皮夹克属于深秋到初冬，排第三。大衣看羊毛含量（70%以上保暖和挺括更稳定）和实测衣长；羽绒看填充物种类和充绒量；皮衣看皮革种类和里布厚度。本文基于11月促销，现在的折扣和库存已经不同，下单前请重新确认商品页的现价和尺码表。"
+        }
+      ],
+      "faq": [
+        {
+          "q": "券什么时候重置？",
+          "a": "午夜零点重置先到先得的随机券和品牌日券。热门尺码可能在那之前就卖完，尺码确定了先锁库存。"
+        },
+        {
+          "q": "冬季外套按什么顺序买？",
+          "a": "先买能兼顾通勤与周末的大衣，再买塞在大衣里的轻薄羽绒或马甲，最后是皮夹克。"
+        },
+        {
+          "q": "大衣面料看什么？",
+          "a": "羊毛含量70%以上，保暖和挺括更稳定。然后把自己的身材和实测衣长、肩宽对比。"
+        }
+      ]
+    }
+  }
+}
